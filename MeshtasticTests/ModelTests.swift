@@ -55,7 +55,7 @@ final class ModelTests: XCTestCase {
 		user.shortName = shortName
 		user.longName = longName
 		user.role = Config.DeviceConfig.Role.client
-		user.hwModel = HardwareModel.heltecHt62
+		user.hwModel = HardwareModel.heltecV20
 		var dataMessage : DataMessage = DataMessage()
 		dataMessage.payload = try user.serializedData()
 		meshPacket.decoded = dataMessage

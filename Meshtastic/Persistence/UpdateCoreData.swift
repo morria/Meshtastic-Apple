@@ -187,9 +187,12 @@ func upsertNodeInfoPacket (packet: MeshPacket, context: NSManagedObjectContext) 
 					}
 
 					Task {
+						let hwModelId = newUser.hwModelId
 						Api().loadDeviceHardwareData { (hw) in
-							let dh = hw.first(where: { $0.hwModel == newUser.hwModelId })
-							newUser.hwDisplayName = dh?.displayName
+							let dh = hw.first(where: { $0.hwModel == hwModelId })
+							if dh != nil {
+								newUser.hwDisplayName = dh!.displayName
+							}
 						}
 					}
 					newNode.user = newUser
