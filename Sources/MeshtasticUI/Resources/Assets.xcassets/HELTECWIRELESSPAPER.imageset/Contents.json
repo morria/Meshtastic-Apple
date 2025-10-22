@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "heltec-wireless-paper.svg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

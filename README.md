@@ -10,8 +10,8 @@ This project always uses the latest release version of XCode.
 
 1. Clone the repo.
 2. Set up git hooks to automatically lint the project when you commit changes.
-2. Open `Meshtastic.xcworkspace`
-2. Build and run the `Meshtastic` target.
+3. Open `Meshtastic.xcworkspace`
+4. Build and run the `Meshtastic` target.
 
 ```sh
 git clone git@github.com:meshtastic/Meshtastic-Apple.git
@@ -19,6 +19,23 @@ cd Meshtastic-Apple
 ./scripts/setup-hooks.sh
 open Meshtastic.xcworkspace
 ```
+
+### Building with Swift Package Manager
+
+The project now supports building from the command line using Swift Package Manager:
+
+```sh
+# Build all modules
+swift build
+
+# Run tests
+swift test
+
+# Or use the convenience script
+./build.sh
+```
+
+For more details on the SPM structure and build options, see [BUILD.md](BUILD.md).
 
 ## Technical Standards
 
